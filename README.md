@@ -47,6 +47,6 @@ Used to display the frequency distribution of categorical student data.
 ### Connect With Me
 - LinkedIn: https://in.linkedin.com/in/reddyrani-2006jun13
 
-  Fell Free to connect with me for feedback, collaboration, or discussions related to Python, Data Analytics, and Software Development.
+  Feel Free to connect with me for feedback, collaboration, or discussions related to Python, Data Analytics, and Software Development.
 ## Conclusion
 This project demonstrates the practical application of python data analysis and visualization libraries to explore and understand student academic performance.
